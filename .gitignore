@@ -1,0 +1,43 @@
+# Geospatial binary data (too large for Git)
+*.tif
+*.tiff
+*.img
+*.vrt
+*.kmz
+
+# Compression progress tracking
+.compression_progress.json
+.download_progress.json
+
+# XML metadata (large, available from NOAA S3)
+*.xml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage
